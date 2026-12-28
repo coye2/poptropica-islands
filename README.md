@@ -28,6 +28,11 @@
 
 <br>
 
+
+## Play together
+
+Hubs are open places to meet: Uptown, Pier, Schoolyard, Splash and Night Market, with tag, races, hoops, dance-off and more. Friends' rooms take a six-letter code and work on every island. Typing and voice only work in friends' rooms. The server is one Cloudflare Worker in `web/mp`.
+
 ## Play it on a phone or an Xbox
 
 | | |

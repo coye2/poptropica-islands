@@ -1,0 +1,44 @@
+# Changelog
+
+## 3.0 Play together
+2026-12-27
+
+- Hubs: open places to meet other players. Uptown, a city block with a court, shops, an arcade and a rooftop, plus Pier, Schoolyard, Splash and Night Market.
+- Friends’ rooms: make a room, share the code, and travel any island together. You see each other’s real outfits, hair and boards. Typing and voice work there.
+- Games in the hubs: tag, wheel hunt, races, hoops, dance-off, stack, and Blanks, a fill-in-the-blank card game.
+- Phrases and moves: wave, dance, spin, clap, sit and cheer.
+- Mute and report on every player.
+- A news board on the home screen, and this list.
+
+## 2.9 Xbox controls
+2026-12-27
+
+- On Xbox, the controller now plays the whole game in Edge without changing any setting. Hold the Menu button and choose “Use game controls” for every button.
+- Fixed: the page hid Edge’s own menu.
+
+## 2.8 32 new hairstyles
+2026-12-27
+
+- Locs, box braids, cornrows, waves, fades, mullet, wolf cut, afro puffs, bantu knots and more: 59 styles in all.
+- Locs, bangs and loose strands now hang in front of the face.
+
+## 2.7 Spillway
+2026-12-27
+
+- A skating island with 14 places, 30 boards to win and find, five crews, a race and a flood.
+- Fixed: a blue bar at the bottom of the iPhone screen.
+
+## 2.6 A new look
+2026-12-27
+
+- New home screen, wardrobe, maps and menus.
+
+## 2.5 Deadfall
+2026-12-26
+
+- A tournament island with 17 rooms and a secret under the arena.
+
+## 2.0 The Last Show
+2026-12-25
+
+- A closed circus with 14 rooms to search.

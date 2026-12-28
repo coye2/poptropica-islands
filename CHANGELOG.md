@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.1 Better on Xbox, calmer home screen
+2026-12-27
+
+- News is a button now, so nothing covers the islands. A red dot means something is new.
+- Controller: menus go up, down, left and right the way they look, and scroll along.
+- Controller: type codes and chat with an on-screen keyboard.
+- Controller on the home screen: LT opens Play together, X opens News.
+- Xbox without game controls: hold any way on the D-pad to talk.
+- Xbox: buttons stay clear of the edge of the TV, and the screen no longer dims while you play.
+- Fixed: a thin line at the bottom of the iPhone screen.
+
 ## 3.0 Play together
 2026-12-27
 

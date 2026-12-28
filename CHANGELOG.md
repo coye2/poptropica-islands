@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.5 Xbox: no more freezing
+2026-12-27
+
+- Took out browser tricks from today that could freeze the game on a real Xbox.
+- If a flight ever stops half way, the next visit starts in a careful mode by itself.
+- The game notices when it hangs and sends a short note, without anything personal in it.
+
 ## 3.4 Islands load again on slow lines
 2026-12-27
 

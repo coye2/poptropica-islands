@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.3 Xbox stays in the game
+2026-12-27
+
+- The bumpers no longer leave the page. LB opens items and RB the wardrobe.
+- B opens and closes the menu. If Edge leaves full screen, the next press of A brings it back.
+- Going back to the map no longer loads the page again, which made Edge drop full screen and game controls.
+- If Edge turns game controls off, the stick, A and B carry on right away.
+- The menu is on B now, because holding the Menu button is what turns game controls off in Edge.
+
 ## 3.2 No more walls on Spillway
 2026-12-27
 

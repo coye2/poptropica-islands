@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.2 No more walls on Spillway
+2026-12-27
+
+- Fixed: slow boards, and the first plank above all, got stuck at steep ramps on Spillway and in Splash. Keep holding a direction and you always get over.
+
 ## 3.1 Better on Xbox, calmer home screen
 2026-12-27
 

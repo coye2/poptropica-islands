@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.4 Islands load again on slow lines
+2026-12-27
+
+- Fixed: a blue screen when an island took long to arrive. It now shows what is coming, goes on by itself when the line hangs, and offers Try again.
+- Xbox: the download of all islands no longer runs in the background and slows the game down.
+- The download of all islands waits until your island is there.
+- Updates are smaller: the Flash player is no longer fetched each time.
+- Xbox: the TV layout and the on-screen keyboard now also switch on for consoles that call themselves Windows.
+
 ## 3.3 Xbox stays in the game
 2026-12-27
 

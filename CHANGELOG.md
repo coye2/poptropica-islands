@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.7 Islands load, less lag
+2027-01-01
+
+- Xbox: fixed. Moving the left stick could turn Edge's game controls off at once.
+- Xbox: islands load again. A slow flight is no longer stopped and started over while it is still getting there.
+- Islands load faster: nothing large is drawn behind the clouds.
+- Less lag: the picture gets smaller by itself, while you play, when a device cannot keep up.
+- Updates fetch only what changed.
+
 ## 3.6 Smoother controls
 2027-01-01
 

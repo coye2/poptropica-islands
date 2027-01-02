@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.6 Smoother controls
+2027-01-01
+
+- Menus move exactly one step at a time on every controller.
+- Xbox: a button no longer arrives twice, so nothing is skipped or pressed twice.
+- Letting go of the stick no longer turns you round for a moment.
+
 ## 3.5 Xbox: no more freezing
 2026-12-27
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.8 Loft
+
+- Your own place: a studio to start with, a warehouse and a penthouse to move up to. Open it from the home screen, the menu, or the door next to the shoe shop in Uptown.
+- 28 pieces of furniture and decoration. Drag them anywhere; small things stand on tables and shelves.
+- Things work: sit down, switch the lights and the TV, kick the ball, play the guitar, change the song, play Stack on the arcade machine.
+- Twelve golden trophies for finished islands, each with 50 tickets.
+- Tickets: win them in the games in the hubs. They pay for furniture and rooms, and nothing here costs real money.
+- Friends in your room can visit your loft and talk there. They cannot move anything.
+
 ## 3.7 Islands load, less lag
 2027-01-01
 

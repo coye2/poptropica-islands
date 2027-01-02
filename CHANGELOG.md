@@ -1,6 +1,7 @@
 # Changelog
 
 ## 3.8 Loft
+2027-01-02
 
 - Your own place: a studio to start with, a warehouse and a penthouse to move up to. Open it from the home screen, the menu, or the door next to the shoe shop in Uptown.
 - 28 pieces of furniture and decoration. Drag them anywhere; small things stand on tables and shelves.
